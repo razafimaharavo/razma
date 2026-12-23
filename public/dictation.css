@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  background: #f4f8fa;
+  color: #102339;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+}
+main {
+  padding: 24px;
+  width: min(100%, 440px);
+  text-align: center;
+}
+h1 {
+  font-size: 22px;
+  margin: 8px;
+}
+p {
+  margin: 12px 0 20px;
+}
+button {
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  font-weight: bold;
+}
+#start {
+  background: #007666;
+  color: white;
+}
+[role="status"] {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+[data-dark] body {
+  background: #0b1929;
+  color: #effaff;
+}
+[data-dark] #start {
+  background: #55e5bd;
+  color: #102339;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-active] img {
+    animation: pulse 1s ease-in-out infinite alternate;
+    border-radius: 50%;
+  }
+}
+@keyframes pulse {
+  to {
+    box-shadow: 0 0 0 12px #19ab8640;
+  }
+}

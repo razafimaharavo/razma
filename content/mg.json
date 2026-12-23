@@ -1,0 +1,195 @@
+{
+  "nav": [
+    "Fandraisana",
+    "Tolotra",
+    "Asa vita",
+    "Momba anay",
+    "Ekipa",
+    "Fifandraisana",
+    "Fanontaniana",
+    "Fiainana manokana",
+    "Fanamarihana ara-dalàna"
+  ],
+  "hero": ["Ny vinanao.", "Ny teknolojia", "avy aminay."],
+  "studio": "Ekipa mahaleo tena amin’ny sehatra nomerika",
+  "intro": "Mamolavola sy manangana sehatra web haingana sy azo itokisana izahay, afaka mivelatra miaraka amin’ny orinasanao.",
+  "cta": "Andao hiresaka ny tetikasanao",
+  "explore": "Jereo ny tolotray",
+  "place": "Madagasikara · Dubai",
+  "global": "Fiaraha-miasa iraisam-pirenena",
+  "art": [
+    "Topimaso",
+    "Miasa",
+    "Fahombiazana",
+    "Haingana",
+    "Fiarovana",
+    "Voarafitra",
+    "Asa",
+    "Kalitao sy fiarovana"
+  ],
+  "strip": [
+    "Full-stack",
+    "Avy amin’ny endrika ka hatramin’ny famoahana",
+    "Kalitao sy fiarovana",
+    "Fitsapana mandeha ho azy",
+    "Fahombiazana",
+    "Fanatsarana mitohy",
+    "Fanohanana",
+    "Aorian’ny famoahana"
+  ],
+  "stack": "Teknolojia mifanaraka amin’ny filànao",
+  "head": [
+    "Vahaolana nomerika feno.",
+    "Ny asa vitanay.",
+    "Ny fomba fiasanay",
+    "Ekipa iray, toerana roa.",
+    "Hangataka tombam-bidy"
+  ],
+  "titles": [
+    "Tranonkala sy varotra",
+    "Rindranasa sy SaaS",
+    "API sy asa mandeha ho azy",
+    "Fiarovana sy fikojakojana"
+  ],
+  "services": [
+    "Asehoy amin’ny tranonkala haingana ny vokatrao ary ataovy mora ny famandrihana.",
+    "Omeo fitaovana mifanaraka amin’ny asany ny ekipanao amin’ny web sy finday amin’ny alalan’ny React Native.",
+    "Ampifandraiso amin’ny API REST ny rindranasanao mba tsy hampidirana angona indroa.",
+    "Arovy ny fanavaozana amin’ny fitsapana mandeha ho azy, CI/CD ary fanaraha-maso ny fahombiazana."
+  ],
+  "tags": ["Fiarovana amin’ny web · SaaS", "Fitaterana · Famandrihana"],
+  "projects": [
+    "Sehatra SaaS iray hamakafakana sy hanaraha-maso ny fiarovana tranonkala maro amin’ny tabilao iray.",
+    "Sehatra fitaterana ahafahana mitady fiaingana, mifidy toerana ary mitantana famandrihana."
+  ],
+  "details": [
+    "Afaka mijery ireo sehatra arahi-maso ny teknisianina, mandahatra ny olana araka ny hamafiny ary mamaky tatitra. Hita koa raha mandeha ny tranonkala.",
+    "Mampiditra ny diany ny mpandeha ary mifidy seza eo amin’ny sarin’ny fiara. Tantanan’ny mpitatitra ao amin’ny sehatra natokana ho azy ny fiaingana sy ny fiara ary ny famandrihana."
+  ],
+  "view": "Hijery ny tetikasa",
+  "phases": ["Famaritana", "Famolavolana", "Fanamboarana", "Famoahana"],
+  "steps": [
+    "Faritanay miaraka aminao ny tanjona sy ny filàn’ny mpampiasa.",
+    "Volavolainay ny dingana sy ny endriky ny pejy ka iarahana manamarina.",
+    "Ataonay tsikelikely ny asa ary sedrainay ireo fiasa lehibe.",
+    "Omaninay ny famoahana ary ifanarahana amin’ny ekipanao ny fanaraha-maso."
+  ],
+  "team": "Miara-miasa avy eto Madagasikara sy any Dubai ny ekipanay amin’ny famolavolana, fampivoarana full-stack ary fitsapana. Asehonay anao lavitra ny fivoaran’ny asa ary soratanay ny fanapahan-kevitra.",
+  "about": "Manampy orinasa hanomboka tolotra an-tserasera na hanavao fitaovana anatiny ny RAZMA. Miainga amin’ny filàna tena misy izahay mba hamaritana ny kinova voalohany sy ny fanatsarana manaraka.",
+  "questions": [
+    "Ohatrinona ny vidiny ary hafiriana ny asa?",
+    "Ahoana no angatahana tombam-bidy?",
+    "Inona avy ny fiasa tokony hofidina?",
+    "Ahoana no iarovanareo ny rindranasa?",
+    "Manamboatra rindranasa finday ve ianareo?",
+    "Afaka manangana fivarotana an-tserasera ve ianareo?"
+  ],
+  "cost": "Miankina amin’ny fiasa sy ny rafitra ampifandraisina ary ny votoaty efa misy ny vidiny sy ny fotoana. Lazao ao amin’ny taratasy ny laharam-pahamehanao mba hahazoana tombana.",
+  "contact": "Lazao ao amin’ny taratasy ny asanao sy ny mpanjifanao ary ny tanjonao. Afaka mamaly amin’ny mailaka ny ekipa.",
+  "features": "Ho an’ny famandrihana dia atombohy amin’ny fotoana malalaka, ny safidy ary ny fanamafisana. Ho an’ny SaaS dia farito ny anjara asa sy ny tabilao ilaina.",
+  "security": "Afaka manamarina ny fahazoan-dalana sy mitsapa amin’ny Playwright ary mikojakoja aorian’ny famoahana izahay.",
+  "mobile": "Afaka manamboatra rindranasa iOS sy Android mifandray amin’ny API-nao amin’ny React Native izahay.",
+  "shop": "Afaka manao katalaogy sy harona ary fanaraha-maso ny baiko izahay. Lazao ny tsena sy ny fomba fandoavanao vola.",
+  "labels": [
+    "Anarana feno",
+    "Adiresy mailaka",
+    "Orinasa",
+    "Firenena",
+    "Karazana tetikasa",
+    "Teti-bola",
+    "Fotoana irina",
+    "Mombamomba ny tetikasa"
+  ],
+  "consent": "Manaiky aho ny hampiasana ny angonako hamaliana ny fangatahako.",
+  "form": [
+    "Alefa ny fangatahana",
+    "Eo am-pandefasana…",
+    "Voaray ny fangatahanao. Misaotra !",
+    "Tsy lasa. Andramo indray afaka kelikely.",
+    "Hamarino ny saha takiana, ny mailaka ary ny fanazavana (litera 10 fara fahakeliny).",
+    "Hafa",
+    "Saha takiana",
+    "Lasa ny fangatahana fa tsy lasa ny mailaka fanamafisana."
+  ],
+  "mail": [
+    "Fangatahana tetikasa vaovao",
+    "Voaray ny fangatahanao",
+    "Misaotra nifandray taminay. Handinika ny tetikasanao ny ekipa RAZMA ary hamaly amin’ny mailaka.",
+    "Daty nandraisana"
+  ],
+  "chat": [
+    "Mpanampy RAZMA",
+    "Ny fanontanianao",
+    "Alefa",
+    "Akatona",
+    "Aza mandefa angona manokana. Mety handinika ny fanontanianao ny IA ivelany.",
+    "Betsaka loatra ny fangatahana. Andramo indray avy eo.",
+    "Valiny voaomana",
+    "Safidy",
+    "Fiteny",
+    "Endrika",
+    "Ho amin’ny votoaty"
+  ],
+  "greeting": "Manao ahoana ! Inona ny tetikasa tianao hotanterahina?",
+  "unknown": "Tsy manana vaovao voamarina momba izany aho. Mifandraisa amin’ny ekipa amin’ny alalan’ny taratasy.",
+  "themes": ["Rafitra", "Mazava", "Maizina"],
+  "privacy": "Rehefa manaiky ianao dia alefa amin’ny mailaka any amin’ny RAZMA ny fangatahanao. Tsy misy tahiry mpanjifa eto. Ao amin’ny navigateur ny safidinao. Mety halefa any amin’ny mpanome IA ny fanontanianao. Kaody vonjimaika no ampiasaina hisorohana ny fanararaotana. Ampiasao ny taratasy raha hijery na hanitsy na hamafa angona. Mety halefan’ny navigateur any amin’ny tolotra ivelany ny feonao mba havadika ho soratra. Tsy mitahiry feo ny RAZMA.",
+  "legal": "RAZMA dia ekipa nomerika mahaleo tena miasa eto Madagasikara sy any Dubai. Ho fampahafantarana ny tetikasa aseho. Tolotra nankatoavin’ny ekipa ihany no mamaritra ny asa sy ny fepetra. Kasaina hampiantranoina ao amin’ny o2switch ny tranonkala.",
+  "scroll": ["Ajanony ny fihodinana", "Tohizo ny fihodinana"],
+  "enquiry": [
+    "Ny mombamomba anao",
+    "Ny tetikasanao",
+    "Misafidiana sokajy",
+    "Tanjona, fiasa ilaina, fepetra…",
+    "Litera 10 fara fahakeliny"
+  ],
+  "followUp": [
+    "Aorian’ny fangatahanao",
+    "Fandinihana ny filànao",
+    "Dinihinay ny tanjonao, ny fepetra ary ny antontan-taratasy nampitainao.",
+    "Fifampiresahana amin’ny mailaka",
+    "Faritantsika miaraka ny fiasa ilaina sy ny laharam-pahamehana.",
+    "Tolotra mifanaraka aminao",
+    "Hazavainay ny asa hatao, ny teti-bola ary ny fotoana vinavinaina."
+  ],
+  "upload": [
+    "Hampiditra rakitra",
+    "PDF, JPG na PNG · 5 Mo raha be indrindra",
+    "Esory ny rakitra",
+    "Tsy ekena ilay rakitra. Misafidiana PDF, JPG na PNG tsy mihoatra ny 5 Mo."
+  ],
+  "voice": [
+    "Vonona",
+    "Mihaino",
+    "Mandinika…",
+    "Vonona ny valiny",
+    "Mamaky ny valiny",
+    "Alefaso ny feo",
+    "Vonoy ny feo",
+    "Atsaharo ny famakiana",
+    "Mametraha fanontaniana am-bava",
+    "Atsaharo ny fandraisam-peo",
+    "Resaka vaovao",
+    "Mety halefan’ny navigateur any amin’ny tolotra ivelany ny feonao mba havadika ho soratra. Tsy mitahiry feo ny RAZMA.",
+    "Atombohy ny fitenenana",
+    "Aoka ihany",
+    "Tsy nahazo alalana ny mikrô. Omeo alalana ao amin’ny navigateur na soraty ny fanontanianao.",
+    "Tsy misy fanovàna feo ho soratra amin’ity fiteny ity eto. Azonao soratana ny fanontanianao.",
+    "Tsy misy feo mifanaraka amin’ity fiteny ity. Afaka manoratra hatrany ianao.",
+    "Tsy nisy feo azo. Andramo indray na soraty ny fanontanianao.",
+    "Hamarino ny soratra alohan’ny handefasana azy.",
+    "Omeo alalana hisokatra ny varavarankely na ampiasao ny fitendry.",
+    "Tsy azo ny valiny. Andramo indray na ampiasao ny taratasy.",
+    "Mitenena ao amin’ilay varavarankely misokatra",
+    "Litera 500 raha be indrindra. Hafohezo ny fanontaniana.",
+    "Henoy indray",
+    "Fanazavana bebe kokoa",
+    "Mety hokarakarain’ny tolotra ivelan’ny navigateur ny feo."
+  ],
+  "advice": [
+    "Raha hanombana ny vidin’ny fivarotanao dia ilaina ny isan’ny vokatra, ny faritra hanaterana ary ny fomba fandoavana. Efa manana katalaogy ve ianao?",
+    "Mba hanombanana ny rindranasa finday dia farito ny fiasa tena ilaina sy ny API efa misy. iOS sa Android sa izy roa no kendrenao?",
+    "Ho an’ny fivarotanao dia atombohy amin’ny fisafidianana vokatra ka hatramin’ny fanamafisana ny baiko. Mila fitantanana tahiry sy famerenana entana koa ve ianao?",
+    "Inona no asa voalohany tokony ho vitan’ny mpampiasa amin’ny finday? Raha famandrihana dia azo atomboka amin’ny fifidianana fotoana sy ny fanamafisana izany."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "nav": [
+    "Accueil",
+    "Services",
+    "Réalisations",
+    "À propos",
+    "Équipe",
+    "Contact",
+    "FAQ",
+    "Confidentialité",
+    "Mentions légales"
+  ],
+  "hero": ["Vos ambitions.", "Notre", "technologie."],
+  "studio": "Studio digital indépendant",
+  "intro": "Nous concevons et développons des plateformes web fiables, rapides et évolutives, pensées pour faire grandir votre entreprise.",
+  "cta": "Parlons de votre projet",
+  "explore": "Explorer nos services",
+  "place": "Madagascar · Dubaï",
+  "global": "Collaboration internationale",
+  "art": [
+    "Vue d’ensemble",
+    "En ligne",
+    "Performance",
+    "Rapide",
+    "Sécurité",
+    "Intégrée",
+    "Activité",
+    "Qualité & sécurité"
+  ],
+  "strip": [
+    "Full-stack",
+    "Du design au déploiement",
+    "Qualité & sécurité",
+    "Tests automatisés",
+    "Performance",
+    "Optimisation continue",
+    "Accompagnement",
+    "Après la mise en ligne"
+  ],
+  "stack": "Des technologies choisies selon vos besoins",
+  "head": [
+    "Le digital, de bout en bout.",
+    "Des solutions concrètes.",
+    "Notre méthode de travail",
+    "Une équipe, deux horizons.",
+    "Demander un devis"
+  ],
+  "titles": [
+    "Sites web & e-commerce",
+    "Applications & SaaS",
+    "API & automatisation",
+    "Sécurité & maintenance"
+  ],
+  "services": [
+    "Présentez vos offres sur un site rapide et simplifiez le parcours jusqu’à la commande.",
+    "Donnez à vos équipes un outil métier sur mesure, sur le web et sur mobile avec React Native.",
+    "Reliez vos logiciels par API REST pour éviter les doubles saisies et synchroniser vos données.",
+    "Sécurisez chaque évolution avec des tests automatisés, des déploiements CI/CD et un suivi des performances."
+  ],
+  "tags": ["Sécurité web · SaaS", "Transport · Réservation"],
+  "projects": [
+    "Une plateforme SaaS pour analyser et surveiller la sécurité de plusieurs sites depuis un tableau de bord.",
+    "Une plateforme de transport qui réunit recherche de départs, choix des places et gestion des réservations."
+  ],
+  "details": [
+    "L’équipe technique retrouve les domaines suivis, examine les constats par niveau de gravité et consulte les rapports. Le suivi de disponibilité complète les analyses de sécurité.",
+    "Le voyageur renseigne son trajet puis choisit sa place sur le plan du véhicule. Dans leur espace de gestion, les opérateurs organisent les départs, les véhicules et les réservations."
+  ],
+  "view": "Voir le projet",
+  "phases": ["Cadrage", "Conception", "Développement", "Mise en ligne"],
+  "steps": [
+    "Nous clarifions vos objectifs et les priorités de vos utilisateurs.",
+    "Nous dessinons les parcours clés et validons les écrans avec vous.",
+    "Nous livrons par étapes et testons les usages critiques.",
+    "Nous préparons le déploiement et convenons du suivi avec votre équipe."
+  ],
+  "team": "Depuis Madagascar et Dubaï, notre équipe réunit conception d’interfaces, développement full-stack et assurance qualité. Nous travaillons à distance avec vous, autour de démonstrations et de décisions documentées.",
+  "about": "RAZMA accompagne les entreprises qui veulent lancer un service en ligne ou moderniser leurs outils internes. Nous partons d’un besoin concret pour définir une première version utile et préparer ses évolutions.",
+  "questions": [
+    "Quel budget et quel délai prévoir ?",
+    "Comment obtenir un devis ?",
+    "Quelles fonctionnalités choisir ?",
+    "Comment protégez-vous mon application ?",
+    "Développez-vous pour mobile ?",
+    "Pouvez-vous créer ma boutique ?"
+  ],
+  "cost": "Le budget et le calendrier dépendent des fonctionnalités, des intégrations et du contenu disponible. Indiquez vos priorités dans le formulaire pour une estimation personnalisée.",
+  "contact": "Décrivez votre activité, le public visé et votre objectif dans le formulaire. L’équipe pourra vous répondre par email.",
+  "features": "Pour une plateforme de réservation, commencez par les disponibilités, le choix du créneau et la confirmation. Pour un SaaS, précisez les rôles et les tableaux de bord nécessaires.",
+  "security": "Nous pouvons vérifier les droits d’accès, tester les parcours sensibles avec Playwright et prévoir une maintenance après le lancement.",
+  "mobile": "Avec React Native, nous pouvons proposer une application iOS et Android connectée à votre API.",
+  "shop": "Pour votre boutique, nous pouvons prévoir un catalogue, un panier et un suivi des commandes. Précisez vos marchés et vos moyens de paiement dans le formulaire.",
+  "labels": [
+    "Nom complet",
+    "Adresse email",
+    "Entreprise",
+    "Pays",
+    "Type de projet",
+    "Budget estimatif",
+    "Délai souhaité",
+    "Description du projet"
+  ],
+  "consent": "J’accepte l’utilisation de mes données pour répondre à ma demande.",
+  "form": [
+    "Envoyer ma demande",
+    "Envoi en cours…",
+    "Votre demande a été transmise. Merci !",
+    "Envoi impossible. Réessayez plus tard.",
+    "Vérifiez les champs obligatoires, l’email et la description (10 caractères minimum).",
+    "Autre",
+    "Champs obligatoires",
+    "Demande transmise, mais l’accusé de réception n’a pas pu être envoyé."
+  ],
+  "mail": [
+    "Nouvelle demande de projet",
+    "Votre demande a bien été reçue",
+    "Merci de nous avoir contactés. L’équipe RAZMA va étudier votre projet et reviendra vers vous par email.",
+    "Date de réception"
+  ],
+  "chat": [
+    "Assistant RAZMA",
+    "Votre question",
+    "Envoyer",
+    "Fermer",
+    "Ne partagez aucune donnée privée. Une IA externe peut analyser votre question.",
+    "Trop de demandes. Réessayez plus tard.",
+    "Réponse FAQ",
+    "Menu",
+    "Langue",
+    "Thème",
+    "Aller au contenu"
+  ],
+  "greeting": "Bonjour ! Quel projet souhaitez-vous réaliser ?",
+  "unknown": "Je n’ai pas d’information vérifiée à ce sujet. Contactez notre équipe via le formulaire.",
+  "themes": ["Système", "Clair", "Sombre"],
+  "privacy": "Le formulaire transmet votre demande par email à RAZMA avec votre accord. Le site ne crée pas de fichier de prospects. Vos préférences restent dans votre navigateur. Les questions du chat peuvent être envoyées à un fournisseur d’IA externe. Les compteurs anti-abus utilisent des identifiants pseudonymisés temporaires. Pour accéder à vos données, les corriger ou demander leur suppression, utilisez le formulaire. La reconnaissance vocale peut envoyer votre voix à un service distant du navigateur. RAZMA ne conserve aucun enregistrement.",
+  "legal": "RAZMA est un studio digital indépendant entre Madagascar et Dubaï. Les présentations de projets sont informatives. Seule une proposition validée par l’équipe peut définir le périmètre et les conditions d’une mission. Hébergement prévu chez o2switch.",
+  "scroll": ["Mettre le défilement en pause", "Reprendre le défilement"],
+  "enquiry": [
+    "Vos coordonnées",
+    "Votre projet",
+    "Choisissez une catégorie",
+    "Objectifs, fonctionnalités attendues, contraintes…",
+    "10 caractères minimum"
+  ],
+  "followUp": [
+    "Après votre demande",
+    "Étude de votre besoin",
+    "Nous examinons vos objectifs, vos contraintes et les documents transmis.",
+    "Échange par email",
+    "Nous précisons avec vous les fonctionnalités et les priorités du projet.",
+    "Proposition sur mesure",
+    "Nous définissons le périmètre, le budget et le calendrier prévisionnel."
+  ],
+  "upload": [
+    "Joindre un fichier",
+    "PDF, JPG ou PNG · 5 Mo max.",
+    "Retirer le fichier",
+    "Fichier non accepté. Choisissez un PDF, JPG ou PNG de 5 Mo maximum."
+  ],
+  "voice": [
+    "Disponible",
+    "Écoute en cours",
+    "Je réfléchis…",
+    "Réponse prête",
+    "Lecture en cours",
+    "Activer la lecture vocale",
+    "Désactiver la lecture vocale",
+    "Arrêter la lecture",
+    "Dicter une question",
+    "Arrêter la dictée",
+    "Nouvelle conversation",
+    "La reconnaissance vocale peut envoyer votre voix à un service distant du navigateur. RAZMA ne conserve aucun enregistrement.",
+    "Commencer la dictée",
+    "Annuler",
+    "Micro refusé. Autorisez-le dans votre navigateur ou écrivez votre question.",
+    "Dictée indisponible ici dans cette langue. Vous pouvez écrire votre question.",
+    "Aucune voix compatible disponible. La discussion reste accessible par écrit.",
+    "Aucune parole reconnue. Réessayez ou écrivez votre question.",
+    "Relisez votre dictée avant de l’envoyer.",
+    "Autorisez la fenêtre de dictée ou utilisez le clavier.",
+    "La réponse n’a pas pu être chargée. Réessayez ou utilisez le formulaire.",
+    "Dictez dans la fenêtre ouverte",
+    "500 caractères maximum. Raccourcissez votre question.",
+    "Réécouter",
+    "Plus de détails",
+    "La voix utilise les services de votre navigateur, qui peuvent traiter le son à distance."
+  ],
+  "advice": [
+    "Pour chiffrer votre boutique, précisez le nombre de références, les zones de livraison et les modes de paiement. Avez-vous déjà un catalogue à importer ?",
+    "Pour estimer votre application mobile, indiquez les parcours indispensables au lancement et si une API existe déjà. Visez-vous iOS, Android ou les deux ?",
+    "Pour votre boutique, je commencerais par un parcours d’achat complet, du catalogue à la confirmation. Souhaitez-vous aussi gérer les stocks et les retours ?",
+    "Pour définir une première version mobile, quel geste vos utilisateurs doivent-ils pouvoir effectuer en priorité ? Une réservation, par exemple, peut commencer par le choix d’un créneau et sa confirmation."
+  ]
+}

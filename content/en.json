@@ -1,0 +1,195 @@
+{
+  "nav": [
+    "Home",
+    "Services",
+    "Work",
+    "About",
+    "Team",
+    "Contact",
+    "FAQ",
+    "Privacy",
+    "Legal notice"
+  ],
+  "hero": ["Your vision.", "Our", "technology."],
+  "studio": "Independent digital studio",
+  "intro": "We design and build fast, reliable web platforms that grow with your business.",
+  "cta": "Let’s talk about your project",
+  "explore": "Explore our services",
+  "place": "Madagascar · Dubai",
+  "global": "International collaboration",
+  "art": [
+    "Overview",
+    "Online",
+    "Performance",
+    "Fast",
+    "Security",
+    "Built in",
+    "Activity",
+    "Quality & security"
+  ],
+  "strip": [
+    "Full-stack",
+    "Design to deployment",
+    "Quality & security",
+    "Automated tests",
+    "Performance",
+    "Ongoing optimisation",
+    "Support",
+    "Beyond launch"
+  ],
+  "stack": "Technology tailored to your needs",
+  "head": [
+    "Digital products, end to end.",
+    "Our work in practice.",
+    "How we work",
+    "One team across two regions.",
+    "Request a quote"
+  ],
+  "titles": [
+    "Websites & e-commerce",
+    "Apps & SaaS",
+    "APIs & automation",
+    "Security & maintenance"
+  ],
+  "services": [
+    "Showcase your offer on a fast website and make checkout easier.",
+    "Give your team a custom business tool on the web and on mobile with React Native.",
+    "Connect your tools with REST APIs to keep data in sync and eliminate duplicate entry.",
+    "Protect each release with automated tests, CI/CD and ongoing performance checks."
+  ],
+  "tags": ["Web security · SaaS", "Transport · Booking"],
+  "projects": [
+    "A SaaS dashboard for analysing and monitoring the security of multiple websites.",
+    "A transport platform that brings departure search, seat selection and booking management together."
+  ],
+  "details": [
+    "Technical teams can review domains, prioritise findings by severity and consult reports. Availability monitoring complements security analysis.",
+    "Travellers enter a route and select seats on the vehicle plan. Operators manage departures, vehicles and bookings in their back office."
+  ],
+  "view": "View project",
+  "phases": ["Discovery", "Design", "Development", "Launch"],
+  "steps": [
+    "We identify your goals and users’ priorities.",
+    "We map key journeys and review screens with you.",
+    "We build in stages and test critical workflows.",
+    "We prepare deployment and agree on follow-up with your team."
+  ],
+  "team": "Our team in Madagascar and Dubai combines interface design, full-stack development and quality assurance. We work remotely with you through demos and documented decisions.",
+  "about": "RAZMA helps businesses launch online services and modernise internal tools. We start with a specific need, scope a useful first release and plan for future changes.",
+  "questions": [
+    "How much will it cost and how long will it take?",
+    "How do I get a quote?",
+    "Which features should I choose?",
+    "How do you protect my app?",
+    "Do you build mobile apps?",
+    "Can you build my online shop?"
+  ],
+  "cost": "Cost and timing depend on features, integrations and available content. Share your priorities in the form for a tailored estimate.",
+  "contact": "Tell us about your business, audience and goal in the form. Our team can follow up by email.",
+  "features": "For bookings, start with availability, time slots and confirmations. For SaaS, specify user roles and the dashboards you need.",
+  "security": "We can review access controls, test sensitive workflows with Playwright and plan maintenance after launch.",
+  "mobile": "With React Native we can build iOS and Android apps connected to your API.",
+  "shop": "We can plan a catalogue, cart and order tracking. Tell us about your markets and payment methods in the form.",
+  "labels": [
+    "Full name",
+    "Email address",
+    "Company",
+    "Country",
+    "Project type",
+    "Estimated budget",
+    "Target date",
+    "Project description"
+  ],
+  "consent": "I agree to my data being used to respond to my enquiry.",
+  "form": [
+    "Send enquiry",
+    "Sending…",
+    "Thank you, your enquiry was sent.",
+    "Unable to send. Try again later.",
+    "Check required fields, email and description (at least 10 characters).",
+    "Other",
+    "Required fields",
+    "Enquiry sent, but we couldn’t send the confirmation."
+  ],
+  "mail": [
+    "New project enquiry",
+    "We received your enquiry",
+    "Thank you for contacting us. The RAZMA team will review your project and follow up by email.",
+    "Received on"
+  ],
+  "chat": [
+    "RAZMA assistant",
+    "Your question",
+    "Send",
+    "Close",
+    "Avoid private details. External AI may analyse your question.",
+    "Too many requests. Try again later.",
+    "FAQ answer",
+    "Menu",
+    "Language",
+    "Theme",
+    "Skip to content"
+  ],
+  "greeting": "Hello! What would you like to build?",
+  "unknown": "I don’t have verified information on that. Please contact our team using the form.",
+  "themes": ["System", "Light", "Dark"],
+  "privacy": "With your consent, the form emails your enquiry to RAZMA. The site keeps no lead database. Preferences stay in your browser. Chat questions may be sent to an external AI provider. Abuse controls use temporary pseudonymous identifiers. Use the form to request access, correction or deletion. Speech recognition may send your voice to a remote browser service. RAZMA does not store recordings.",
+  "legal": "RAZMA is an independent digital studio operating from Madagascar and Dubai. Project descriptions are for information. Scope and terms require a proposal approved by the team. Planned hosting provider is o2switch.",
+  "scroll": ["Pause scrolling", "Resume scrolling"],
+  "enquiry": [
+    "Your contact details",
+    "Your project",
+    "Select a category",
+    "Goals, key features, constraints…",
+    "At least 10 characters"
+  ],
+  "followUp": [
+    "What happens next",
+    "Project review",
+    "We review your goals, constraints and any documents you share.",
+    "Email follow-up",
+    "We work with you to clarify priorities and key features by email.",
+    "Tailored proposal",
+    "We outline the scope, budget and estimated timeline."
+  ],
+  "upload": [
+    "Attach a file",
+    "PDF, JPG or PNG · Max. 5 MB",
+    "Remove file",
+    "File not accepted. Choose a PDF, JPG or PNG up to 5 MB."
+  ],
+  "voice": [
+    "Ready",
+    "Listening",
+    "Thinking…",
+    "Reply ready",
+    "Speaking",
+    "Enable spoken replies",
+    "Mute spoken replies",
+    "Stop speaking",
+    "Dictate a question",
+    "Stop dictation",
+    "New conversation",
+    "Speech recognition may send your voice to a remote browser service. RAZMA does not store recordings.",
+    "Start dictation",
+    "Cancel",
+    "Microphone access denied. Allow it in your browser or type your question.",
+    "Dictation is unavailable here for this language. You can type your question.",
+    "No compatible voice available. Text chat is still available.",
+    "No speech detected. Try again or type your question.",
+    "Review your dictation before sending.",
+    "Allow the dictation window or use your keyboard.",
+    "Could not load the reply. Try again or contact us using the form.",
+    "Dictate in the open window",
+    "Maximum 500 characters. Please shorten your question.",
+    "Play again",
+    "Tell me more",
+    "Speech uses browser services that may process audio remotely."
+  ],
+  "advice": [
+    "For a shop estimate, tell us the catalogue size, shipping regions and payment methods. Do you already have a catalogue to import?",
+    "To estimate the app, we need your essential launch features and whether you already have an API. Are you targeting iOS, Android or both?",
+    "For a shop, I’d start with a complete journey from catalogue to order confirmation. Do you also need stock and returns management?",
+    "Which task should users be able to complete first on mobile? For bookings, for instance, start with selecting a time slot and confirming it."
+  ]
+}
