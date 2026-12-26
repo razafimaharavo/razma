@@ -1,9 +1,9 @@
-name: RAZMA CI/CD
+name: Deploy RAZMA
 
 on:
-  pull_request:
-    branches: [master]
   push:
+    branches: [master]
+  pull_request:
     branches: [master]
   workflow_dispatch:
 
@@ -11,73 +11,77 @@ permissions:
   contents: read
 
 concurrency:
-  group: razma-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: ${{ github.ref == 'refs/heads/master' && 'production' || github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  build:
-    name: Compilation et tests
+  deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       NEXT_TELEMETRY_DISABLED: "1"
       SITE_URL: https://razma.brunelcreative.com
+
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 22
           cache: npm
 
-      - run: npm ci
-      - run: npm run lint
-      - run: npm run build
-      - run: npm test
-      - run: npx playwright install --with-deps --only-shell chromium
-      - run: npm run test:e2e
+      - name: Install dependencies
+        run: npm ci
 
-      - name: Préparer le paquet testé
+      - name: Verify ESLint and TypeScript
+        run: npm run lint
+
+      - name: Build application
+        run: npm run build
+
+      - name: Test application
+        run: npm test
+
+      - name: Test in Chromium
+        if: github.event_name == 'pull_request'
+        run: |
+          npx playwright install --with-deps --only-shell chromium
+          npm run test:e2e
+
+      - name: Prepare production files
         if: github.ref == 'refs/heads/master'
         id: bundle
         run: |
           dir=$(node scripts/bundle.mjs)
           test -s "$dir/app.js"
-          jq -e '.origin == env.SITE_URL' "$dir/dist/manifest.json"
           test -s "$dir/out/index.html"
-          echo "path=$dir" >> "$GITHUB_OUTPUT"
+          jq -e '.origin == env.SITE_URL' "$dir/dist/manifest.json"
+          echo "path=./$dir/" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: github.ref == 'refs/heads/master'
-        with:
-          name: razma
-          path: ${{ steps.bundle.outputs.path }}
-          if-no-files-found: error
-          retention-days: 7
-
-  deploy:
-    name: Déploiement FTP
-    needs: build
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: razma
-          path: release
-
-      - name: Publier à la racine du compte FTP
-        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+      - name: Deploy via FTP
+        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
-          security: strict
-          local-dir: ./release/
+          port: 21
+          local-dir: ${{ steps.bundle.outputs.path }}
           server-dir: /
           state-name: .razma-ftp-sync-state.json
           dangerous-clean-slate: false
+          exclude: |
+            **/.git*
+            **/.github/**
+            **/.deployignore
+            **/node_modules/**
+            **/.env
+            **/.env.*
+            **/docs/**
+            **/*.log
+            **/.vscode/**

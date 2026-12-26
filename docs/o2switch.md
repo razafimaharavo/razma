@@ -26,9 +26,9 @@ La dernière ligne indique le répertoire horodaté. Contrôler dans ce réperto
 ### Déploiement par GitHub Actions
 
 1. Dédier un compte FTP à la racine privée de l’application Node.js. Le workflow dépose directement `app.js`, `dist/`, `out/` et les deux fichiers npm dans `/` du compte FTP. Éviter la racine du compte d’hébergement et `public_html`, qui exposerait les fichiers serveur.
-2. Dans **Settings → Secrets and variables → Actions**, renseigner les secrets du dépôt `FTP_SERVER` (nom d’hôte couvert par le certificat FTPS, sans protocole ni chemin), `FTP_USERNAME` et `FTP_PASSWORD`. Le chemin `/` est fixé dans le workflow.
+2. Dans **Settings → Secrets and variables → Actions**, renseigner les secrets du dépôt `FTP_SERVER` (nom d’hôte sans protocole ni chemin), `FTP_USERNAME` et `FTP_PASSWORD`. Le workflow utilise le port 21 et le chemin `/`. Le FTP simple transmet les identifiants et les fichiers en clair. Utiliser un mot de passe unique pour ce compte dédié.
 3. Dans cPanel, définir `SITE_URL=https://razma.brunelcreative.com`, comme dans le [workflow](../.github/workflows/deploy.yml). Les paramètres SMTP et IA restent dans cPanel.
-4. Pousser sur `master` ou lancer **RAZMA CI/CD → Run workflow** sur cette branche. Après le lint, la compilation et les tests Node et Chromium, GitHub conserve le paquet pendant sept jours et le synchronise par FTPS. Le fichier `.razma-ftp-sync-state.json` suit les fichiers publiés. Le transfert met à jour le dossier en place, sans vider la racine. Prévoir une fenêtre de maintenance pour les changements sensibles.
+4. Pousser sur `master` ou lancer **Deploy RAZMA → Run workflow** sur cette branche. Après le lint, la compilation et les tests Node, le même job prépare le paquet avec `scripts/bundle.mjs` puis synchronise son contenu par FTP. Les pull requests exécutent aussi les tests Chromium et ne publient aucun fichier. Le fichier `.razma-ftp-sync-state.json` suit les fichiers publiés. Le transfert met à jour le dossier en place, sans vider la racine. Prévoir une fenêtre de maintenance pour les changements sensibles.
 5. Dans cPanel, utiliser **Run NPM Install** à la première installation et après un changement de dépendances. Redémarrer l’application après une modification du serveur ou de ses variables, puis effectuer la recette de la section 4.
 
 ## 3. Messagerie
