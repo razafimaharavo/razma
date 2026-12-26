@@ -57,6 +57,8 @@ Après une modification de .env, redémarrer le processus Node. La commande `npm
 
 ## Vérification
 
+Après `npm ci` ou `npm install`, Husky lance `npm run check` avant chaque `git push`, sur toutes les branches. Cette commande vérifie ESLint et TypeScript, reconstruit le site pour les tests d’intégration, puis lance les tests Node.js. Si une étape échoue, Git bloque le push. Les tests Chromium restent dans GitHub Actions et peuvent aussi être lancés localement.
+
 ```bash
 npm run lint
 npm run build
@@ -66,6 +68,12 @@ npm run test:e2e
 ```
 
 Les tests d’intégration utilisent le manifeste du build. Les essais d’email et d’IA sont locaux. CHROMIUM_PATH permet de réutiliser un exécutable disponible. `npm run format` applique Prettier. `npm run bundle` génère une version légère dans release. Voir le guide pour construire avec le domaine définitif.
+
+## Déploiement GitHub Actions
+
+Le [workflow RAZMA CI/CD](.github/workflows/deploy.yml) vérifie les pull requests vers `master`. Un push sur `master` ou un lancement manuel sur cette branche publie le paquet testé par FTPS dans `/`. Le build cible `https://razma.brunelcreative.com`.
+
+Avant le premier push, vérifier que la racine du compte FTP correspond au dossier privé de l’application Node.js et que cPanel utilise la même valeur de `SITE_URL`. Voir la [configuration du déploiement automatique](docs/o2switch.md#déploiement-par-github-actions).
 
 ## À finaliser avant publication
 

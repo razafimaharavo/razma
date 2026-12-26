@@ -4,6 +4,8 @@
   "description": "",
   "main": "app.js",
   "scripts": {
+    "prepare": "husky",
+    "check": "npm run lint && npm run build && npm test",
     "dev": "next dev --webpack",
     "build": "next build --webpack && tsc -p server && node --env-file-if-exists=.env scripts/export.mjs",
     "start": "node --env-file-if-exists=.env app.js",
@@ -37,6 +39,7 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
+    "husky": "^9.1.7",
     "prettier": "^3.10.3",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",

@@ -23,6 +23,14 @@ La dernière ligne indique le répertoire horodaté. Contrôler dans ce réperto
 5. Utiliser Run NPM Install sur le paquet léger. Si un terminal est disponible, activer l’environnement par la commande fournie par cPanel puis vérifier `node -v`, `node -e "require('node:sqlite');require('nodemailer')"`. Préserver le lien node_modules géré par l’hébergeur. Aucune compilation Next sur le serveur.
 6. Enregistrer puis utiliser Restart. Tester deux démarrages pour vérifier que les quotas persistent. En cas d’erreur 503, contrôler le journal privé, la correspondance de SITE_URL, les droits du dossier et la disponibilité de SQLite. Ne pas désactiver les limites pour contourner un échec.
 
+### Déploiement par GitHub Actions
+
+1. Dédier un compte FTP à la racine privée de l’application Node.js. Le workflow dépose directement `app.js`, `dist/`, `out/` et les deux fichiers npm dans `/` du compte FTP. Éviter la racine du compte d’hébergement et `public_html`, qui exposerait les fichiers serveur.
+2. Dans **Settings → Secrets and variables → Actions**, renseigner les secrets du dépôt `FTP_SERVER` (nom d’hôte couvert par le certificat FTPS, sans protocole ni chemin), `FTP_USERNAME` et `FTP_PASSWORD`. Le chemin `/` est fixé dans le workflow.
+3. Dans cPanel, définir `SITE_URL=https://razma.brunelcreative.com`, comme dans le [workflow](../.github/workflows/deploy.yml). Les paramètres SMTP et IA restent dans cPanel.
+4. Pousser sur `master` ou lancer **RAZMA CI/CD → Run workflow** sur cette branche. Après le lint, la compilation et les tests Node et Chromium, GitHub conserve le paquet pendant sept jours et le synchronise par FTPS. Le fichier `.razma-ftp-sync-state.json` suit les fichiers publiés. Le transfert met à jour le dossier en place, sans vider la racine. Prévoir une fenêtre de maintenance pour les changements sensibles.
+5. Dans cPanel, utiliser **Run NPM Install** à la première installation et après un changement de dépendances. Redémarrer l’application après une modification du serveur ou de ses variables, puis effectuer la recette de la section 4.
+
 ## 3. Messagerie
 
 Prendre le nom d’hôte TLS et les paramètres indiqués par la configuration du compte mail. Utiliser le port 465 avec TLS implicite ou 587 avec STARTTLS obligatoire. SMTP_FROM doit être autorisé pour ce compte. CONTACT_TO reçoit les demandes. Le prospect n’apparaît que dans le Reply-To validé de la notification et comme destinataire de son accusé.
