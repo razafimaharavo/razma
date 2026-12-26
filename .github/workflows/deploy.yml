@@ -58,7 +58,7 @@ jobs:
           retention-days: 7
 
   deploy:
-    name: Déploiement FTPS
+    name: Déploiement FTP
     needs: build
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
@@ -75,7 +75,7 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
+          protocol: ftp
           security: strict
           local-dir: ./release/
           server-dir: /
